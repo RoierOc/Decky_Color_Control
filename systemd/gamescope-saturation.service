@@ -1,0 +1,14 @@
+[Unit]
+Description=Gamescope SDR color control
+After=gamescope-session.service
+PartOf=gamescope-session.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/gamescope-saturation watch
+ExecStop=%h/.local/bin/gamescope-saturation restore
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=gamescope-session.service

@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+__pycache__/
+*.py[cod]
+/dist/
+/plugin/dist/
+/docs/superpowers/
+*.zip
+.env
+.env.*
