@@ -2,6 +2,8 @@
 
 Decky plugin for global SDR color control on the Lenovo Legion Go S, with brightness, contrast, saturation, gamma, and individual RGB gain controls in SteamOS Gaming Mode.
 
+![Legion Color Control panel in SteamOS Gaming Mode showing saturation, brightness, contrast, gamma, and red gain](docs/images/gaming-mode.png)
+
 ## What it does
 
 The Decky panel saves your settings locally. A systemd user service generates a 17×17×17 color lookup table and applies it to Gamescope's SDR look. Settings persist across Gaming Mode sessions. The panel shows whether the service is active and warns if another Gamescope color look is in use.
